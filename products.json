@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Gaming Laptop",
+    "description": "Affordable gaming laptop with dedicated graphics card",
+    "price": 67000
+  },
+  {
+    "name": "Office Laptop",
+    "description": "Lightweight laptop suitable for office work and students",
+    "price": 52000
+  },
+  {
+    "name": "Wireless Earbuds",
+    "description": "Noise cancelling earbuds with long battery life",
+    "price": 2999
+  }
+]
+
+
+
+
+
